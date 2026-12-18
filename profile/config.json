@@ -1,0 +1,112 @@
+{
+  "username": "mohamedabdulrazek",
+  "name": "MOHAMED",
+  "role": "Software tester: Java, Selenium, TestNG, Cucumber",
+  "location": "CAIRO, EGYPT",
+  "photo": "profile/assets/photo.jpg",
+  "about": [
+    {
+      "message": "Finished the OrangeHRM suite: 11 Selenium + TestNG tests, Allure report",
+      "date": "2026-12-17"
+    },
+    {
+      "message": "Cucumber BDD session: OrangeHRM login as a Gherkin feature file",
+      "date": "2026-08-16"
+    },
+    {
+      "message": "Wrote a Postman collection and environment for the TMDB REST API",
+      "date": "2026-07-31"
+    },
+    {
+      "message": "Selenium practice set: alerts, frames, dropdowns, waits, dynamic loading",
+      "date": "2026-07-30"
+    }
+  ],
+  "stack": [
+    "Java",
+    "Selenium",
+    "TestNG",
+    "Cucumber",
+    "Gherkin",
+    "Apache Maven",
+    "Allure",
+    "Postman",
+    "SQL",
+    "Git",
+    "GitHub",
+    "IntelliJ IDEA"
+  ],
+  "projects": [
+    {
+      "name": "automation-testing-project",
+      "url": "https://github.com/mohamedabdulrazek/automation-testing-project",
+      "description": "OrangeHRM UI suite: 11 test cases with Selenium, TestNG and the Page Object Model, plus an Allure report.",
+      "language": "Java",
+      "tags": [
+        "Selenium",
+        "TestNG",
+        "Allure"
+      ]
+    },
+    {
+      "name": "Swaglabs-Automation",
+      "url": "https://github.com/mohamedabdulrazek/Swaglabs-Automation",
+      "description": "Sauce Labs shop flows in Selenium: login, inventory and data-driven login tests with page objects.",
+      "language": "Java",
+      "tags": [
+        "Selenium",
+        "TestNG",
+        "POM"
+      ]
+    },
+    {
+      "name": "cucomber-All-Session",
+      "url": "https://github.com/mohamedabdulrazek/cucomber-All-Session",
+      "description": "Cucumber practice: OrangeHRM login written as a Gherkin feature with step definitions and hooks.",
+      "language": "Java",
+      "tags": [
+        "Cucumber",
+        "Gherkin",
+        "BDD"
+      ]
+    },
+    {
+      "name": "Automation-Full_Session",
+      "url": "https://github.com/mohamedabdulrazek/Automation-Full_Session",
+      "description": "Selenium practice set: alerts, frames, dropdowns, waits and dynamic loading, reported with Allure.",
+      "language": "Java",
+      "tags": [
+        "Selenium",
+        "Allure",
+        "Practice"
+      ]
+    },
+    {
+      "name": "TMDB-API-Project",
+      "url": "https://github.com/mohamedabdulrazek/TMDB-API-Project",
+      "description": "Postman collection and environment for testing The Movie Database REST API.",
+      "language": "Postman",
+      "tags": [
+        "Postman",
+        "REST API",
+        "JSON"
+      ]
+    },
+    {
+      "name": "OOP-Library-System",
+      "url": "https://github.com/mohamedabdulrazek/OOP-Library-System",
+      "description": "Java console library lending system: abstract items, custom exceptions, clean OOP design.",
+      "language": "Java",
+      "tags": [
+        "Java",
+        "OOP",
+        "Console"
+      ]
+    }
+  ],
+  "links": {
+    "github": "https://github.com/mohamedabdulrazek",
+    "linkedin": "https://www.linkedin.com/in/mohamed-abdulrazek-1107b934b",
+    "email": "mailto:mohamedabdulrazek@users.noreply.github.com"
+  }
+}
