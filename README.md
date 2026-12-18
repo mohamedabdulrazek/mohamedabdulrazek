@@ -4,9 +4,9 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img src="profile/cards/stack-dark.svg" alt="Stack — 12 tools" width="100%"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" alt="Stats — 42 commits, 5 PRs, 0 issues, 0 stars, 13 repos" width="49%"></picture><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" alt="Languages — Java 90.6%, JavaScript 8.2%, HTML 0.8%, CSS 0.3%" width="49%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" alt="Stats — 48 commits, 5 PRs, 0 issues, 0 stars, 14 repos" width="49%"></picture><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" alt="Languages — Java 70.9%, JavaScript 28.2%, HTML 0.6%, CSS 0.2%" width="49%"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" alt="Contributions — 64 total, current streak 1 days, longest 4 days" width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" alt="Contributions — 68 total, current streak 2 days, longest 4 days" width="100%"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-light.svg"><img src="profile/cards/projects-dark.svg" alt="Projects — 6 repositories" width="100%"></picture></p>
 
