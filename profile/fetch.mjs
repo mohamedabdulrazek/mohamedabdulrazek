@@ -12,7 +12,7 @@ const QUERY = `
 query ($login: String!, $from: DateTime!, $to: DateTime!) {
   user(login: $login) {
     followers { totalCount }
-    repositories(ownerAffiliations: OWNER, isFork: false, first: 100) {
+    repositories(ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC, first: 100) {
       totalCount
       nodes {
         name
